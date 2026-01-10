@@ -16,7 +16,7 @@
 
 	<properties>
 		<java.version>1.8</java.version>
-		<Axis2.version>1.7.9</Axis2.version>
+		<Axis2.version>1.8.0</Axis2.version>
 	</properties>
 
 	<dependencies>
